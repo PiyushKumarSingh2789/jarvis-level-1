@@ -27,7 +27,7 @@ while True:
 
     elif "time" in command:
         current_time = datetime.datetime.now().strftime("%H:%M")
-        print(current_time)   # terminal me bhi show hoga
+        print(current_time)   # also print to the terminal
         speak("The time is " + current_time)
 
     elif "exit" in command:
